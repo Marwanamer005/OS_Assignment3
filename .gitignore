@@ -1,0 +1,7 @@
+# build output (make creates these)
+minishell
+*.o
+lex.yy.c
+shell.tab.c
+shell.tab.h
+out.txt

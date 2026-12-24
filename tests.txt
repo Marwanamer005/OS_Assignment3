@@ -1,0 +1,34 @@
+# Test commands for the screenshots. Type them one by one in ./minishell
+# 1. simple commands + arguments
+ls -l
+echo hello world
+# 2. empty line and spaces only (press Enter, then type spaces + Enter): nothing happens
+# 3. built-ins
+pwd
+cd /tmp
+pwd
+cd /folder/that/does/not/exist
+cd
+pwd
+# 4. environment variables
+echo $HOME $USER
+echo [$NOT_SET]
+NAME=Night
+echo hello $NAME
+# 5. redirection
+echo first line > out.txt
+echo second line >> out.txt
+cat < out.txt
+cat < missing.txt
+# 6. pipe
+ls -l | wc -l
+cat out.txt | grep second
+# 7. errors
+nosuchcommand
+echo $?
+| ls
+ls >
+# 8. extras
+ls | sort | head -3
+sleep 3 &
+# 9. leave with Ctrl-D (or: exit)
